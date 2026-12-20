@@ -74,13 +74,13 @@ h4{font-size:1.05rem;font-weight:600;margin-bottom:6px}
 </head>
 <body>
 <main>
-  <nav aria-label="Sections"><b>Beau Richardson</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><b>Beau Richardson</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#linkedin">LinkedIn</a></nav>
 
   <header class="hero">
     <div>
       <h1>Beau Richardson</h1>
       <p class="lede">Data engineer and BI developer. I build pipelines in Python, SQL and Microsoft Fabric, and the Power BI reporting that sits on top of them.</p>
-      <div class="btns"><a class="solid" href="#projects">View projects</a><a href="https://github.com/numeta22" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="btns"><a class="solid" href="#projects">View projects</a><a href="https://github.com/numeta22" target="_blank" rel="noopener">GitHub</a><a href="mailto:beaurichardson13@outlook.com">Email me</a><a href="tel:+15714083194">Call me</a><a id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a></div>
     </div>
     <aside class="tag" aria-label="QR code for this page">
       <div class="qr" id="qr"></div>
@@ -173,15 +173,15 @@ h4{font-size:1.05rem;font-weight:600;margin-bottom:6px}
     <li>Project Hail Mary<span>Andy Weir</span></li>
   </ul>
 
-  <h2 id="contact">Find me</h2>
+  <h2 id="linkedin">LinkedIn</h2>
+  <p class="intro">My full work history is on LinkedIn, and it’s the best place to message me.</p>
   <div class="links">
-    <a href="https://github.com/numeta22" target="_blank" rel="noopener">GitHub: numeta22</a>
-    <a id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+    <a href="https://www.linkedin.com/in/beauspencerrichardson/" target="_blank" rel="noopener">View my LinkedIn profile</a>
   </div>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-var LINKEDIN = ""; // paste your LinkedIn profile URL between the quotes
+var LINKEDIN = "https://www.linkedin.com/in/beauspencerrichardson/";
 if (LINKEDIN) { var li = document.getElementById("li"); li.href = LINKEDIN; li.hidden = false; }
 try {
   var here = location.href.split("#")[0];
