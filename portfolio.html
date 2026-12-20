@@ -174,22 +174,64 @@ h4{font-size:1.05rem;font-weight:600;margin-bottom:6px}
   </ul>
 
   <h2 id="contact">Find me</h2>
-  <div class="links">
-    <a href="https://github.com/numeta22" target="_blank" rel="noopener">GitHub: numeta22</a>
-    <a id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
-  </div>
+
+<div class="links">
+
+  <!-- GitHub -->
+  <a href="https://github.com/numeta22"
+     target="_blank"
+     rel="noopener noreferrer">
+    GitHub: numeta22
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/beauspencerrichardson/"
+     target="_blank"
+     rel="noopener noreferrer">
+    LinkedIn
+  </a>
+
+  <!-- Email Address -->
+  <a href="mailto:beaurichardson13@outlook.com">
+    Email: beaurichardson13@outlook.com
+  </a>
+
+  <!-- Email Button -->
+  <a href="mailto:beaurichardson13@outlook.com"
+     class="email-button">
+    ✉ Email Me
+  </a>
+
+</div>
+
 </main>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-var LINKEDIN = ""; // paste your LinkedIn profile URL between the quotes
-if (LINKEDIN) { var li = document.getElementById("li"); li.href = LINKEDIN; li.hidden = false; }
 try {
   var here = location.href.split("#")[0];
-  var text = /^https?:/.test(here) ? here : "https://github.com/numeta22";
-  new QRCode(document.getElementById("qr"), { text: text, width: 192, height: 192, colorDark: "#10222B", colorLight: "#FFFFFF", correctLevel: QRCode.CorrectLevel.M });
+
+  var text = /^https?:/.test(here)
+    ? here
+    : "https://github.com/numeta22";
+
+  new QRCode(document.getElementById("qr"), {
+    text: text,
+    width: 192,
+    height: 192,
+    colorDark: "#10222B",
+    colorLight: "#FFFFFF",
+    correctLevel: QRCode.CorrectLevel.M
+  });
+
 } catch (e) {
-  document.getElementById("qr").textContent = "QR code unavailable";
+  var qr = document.getElementById("qr");
+  if (qr) {
+    qr.textContent = "QR code unavailable";
+  }
 }
 </script>
+
 </body>
 </html>
